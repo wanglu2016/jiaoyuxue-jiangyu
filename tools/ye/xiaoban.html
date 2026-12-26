@@ -1,0 +1,31 @@
+t: 抽签分的小班
+d: 田纳西 STAR 实验，一万一千多个孩子抽签进小班或普通班。原始记录搬进浏览器，把签重新抽一千遍。
+img: preview-xiaoban.jpg
+js: d-ban.js xiaoban.js
+---
+<h1>抽签分的小班</h1>
+<p class="yin">1985 年秋天，美国田纳西州七十九所小学，刚进幼儿园的孩子抽签分班：有的十五个人一班，有的二十二个人一班。一直跟到三年级。教育里这么大的抽签实验，至今没有几个。</p>
+<div class="kong"><div class="duan" id="nj"></div><span class="zhu" id="rs"></span></div>
+<div class="tu"><canvas id="dian"></canvas></div>
+<p class="zhu">一个点是一个孩子，横着看是阅读加数学的总分。上面是小班，下面是普通班，竖线是平均分。</p>
+
+<h2>会不会只是碰巧</h2>
+<p>假设小班一点用也没有，那么每个孩子考多少分，跟他抽到哪种班无关。那就把签重新抽一遍，看看光凭手气，两边能差出多少。</p>
+<div class="kong"><button class="niu" id="c1">重新抽一次</button><button class="niu shi" id="c2">抽一千次</button><button class="niu" id="c0">放回真的签</button><span id="cs" class="zhu"></span></div>
+<div class="tu"><canvas id="qian"></canvas></div>
+<p class="zhu">只在同一所学校里换签，和当年一样。红线是真实的差距。同一个班的孩子共用一位老师，严格说该整班整班地抽，原始数据没有标出班号，所以这里的把握略微偏高。</p>
+
+<h2>谁得的好处多</h2>
+<div class="tu"><canvas id="shui"></canvas></div>
+<p class="zhu">点是小班比普通班高出多少个标准差，横线是九成五的把握。领免费午餐，说明家里穷。</p>
+<p>黑人孩子得的好处，每个年级都比白人孩子大。穷孩子和不穷的孩子，差得没有那么整齐。</p>
+
+<h2>放在一起看，算大还是算小</h2>
+<div class="tu"><canvas id="bi2"></canvas></div>
+<p id="bw"></p>
+<p>还有一样便宜的办法，当年也一起试了：班还是二十二个人，给老师配一位全天的助手。结果差不多等于没有配。</p>
+<h3>后来的事</h3>
+<p>三年级以后，孩子们全回到普通班。成绩上的好处一年年变小，没有完全消失。二十多年后，有人把这批孩子和税单对上：进过小班的，上大学的多一点。加利福尼亚 1996 年照着全州推开，一下子缺了几万名老师，雇来的多是没有经验的，好处就看不大出来了。</p>
+---foot---
+<p>数据：Project STAR，经 Stock &amp; Watson 整理，R 软件包 AER（<a href="https://github.com/vincentarelbundock/Rdatasets">Rdatasets</a>）。一共 11,598 个孩子，每年都有人搬走、有人搬来：幼儿园进来的，七成多念到了一年级。大约一成孩子中途换了班型。这些都会让结果打点折扣。</p>
+<p>差距都在同一所学校里比，再除以普通班的标准差。长期结果见 Chetty 等，<i>QJE</i> 126:1593 (2011)。</p>

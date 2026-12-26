@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>几十个实验合成一个答案 · 教育学与学习科学疆域图</title>
+<meta name="description" content="皮格马利翁、考前辅导、逃课、评教：六个老问题，几百项研究的原始数字，自己动手合起来算。">
+<meta property="og:title" content="几十个实验合成一个答案 · 教育学与学习科学疆域图">
+<meta property="og:description" content="皮格马利翁、考前辅导、逃课、评教：六个老问题，几百项研究的原始数字，自己动手合起来算。">
+<meta property="og:image" content="https://wanglu2016.github.io/jiaoyuxue-jiangyu/assets/preview-hesuan.jpg">
+<meta name="theme-color" content="#fdfefc">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+</head>
+<body class="ye">
+<header class="tou"><div><a class="ming" href="index.html">教育学与学习科学疆域图</a><nav class="dao"></nav></div></header>
+<main>
+<h1>几十个实验合成一个答案</h1>
+<p class="yin">一项研究说有用，一项说没用，听谁的？把它们全摆出来，大的说话响一点，小的说话轻一点，合起来算一个数。这个办法叫元分析，是教育统计学家格拉斯 1976 年想出来的。这里有六组真的数据，你来合。</p>
+<div class="kong" id="ti6"></div>
+<h2 id="wen" style="margin-top:34px"></h2>
+<p id="shuo"></p>
+<div class="kong"><button class="niu" id="b0">全放回来</button><button class="niu" id="b1">去掉效果最大的三项</button><button class="niu" id="b2">只留人多的一半</button><span class="zhu">点图上哪一行，就把哪一项拿掉或放回。</span></div>
+<div class="tu"><canvas id="lin"></canvas></div>
+<p id="he"></p>
+<div id="tj"><h3 id="tjt"></h3><div class="tu"><canvas id="hui"></canvas></div><p id="tjp"></p></div>
+<h2>放到一把尺子上</h2>
+<p>教育研究爱用“标准差”当单位。把一班孩子的分数排开，三分之二的人落在平均数上下一个标准差里。那么 0.1 是多还是少？</p>
+<div class="tu"><canvas id="chi2"></canvas></div>
+<p class="zhu">红点是这一页和“小班”那一页算出来的，黑点是别人算的。一百个孩子里，正中间那个要是多了 0.1，会往前挪四个位置；多了 0.4，挪十六个。</p>
+</main>
+<footer class="jiao"><div>
+<p>数据：R 软件包 <a href="https://github.com/wviechtb/metadat">metadat</a>（Viechtbauer 等，GPL ≥ 2）收录的 Raudenbush 1985、Kalaian &amp; Raudenbush 1996、Bangert-Drowns 等 2004、Cooper 等 2003（经 Konstantopoulos 2011）、Credé 等 2010、Cohen 1981。</p>
+<p>用随机效应模型（DerSimonian–Laird）。同一所学校、同一项研究出的几个数，这里当成各自独立，把握会偏高一些。没有发表的研究不在里面，所以合出来的数往往偏大。141 个大试验的平均见 Lortie-Forgus &amp; Inglis 2019，一对一辅导见 Nickow 等 2020。</p>
+<p><a href="https://github.com/wanglu2016/jiaoyuxue-jiangyu">源码、数据与说明</a> · 同一系列：<a href="https://wanglu2016.github.io/xinlixue-jiangyu/">心理学</a>、<a href="https://wanglu2016.github.io/shenjingkexue-jiangyu/">神经科学</a>、<a href="https://wanglu2016.github.io/shehuixue-jiangyu/">社会学</a>、<a href="https://wanglu2016.github.io/zhishi-jiangyu/">人类知识</a></p>
+</div></footer>
+<script src="assets/nav.js"></script>
+<script src="assets/ye.js"></script>
+<script src="assets/d-he.js"></script>
+<script src="assets/hesuan.js"></script>
+</body>
+</html>

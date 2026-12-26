@@ -1,0 +1,36 @@
+t: 一万个人怎样忘
+d: 一万名背卡片的人，三亿五千万次复习，每人一条遗忘曲线。再替自己排一次复习。
+img: preview-yiwang.jpg
+js: d-wang.js fsrs.js yiwang.js
+---
+<h1>一万个人怎样忘</h1>
+<p class="yin">1885 年，艾宾浩斯画出第一条遗忘曲线，被试只有他自己。下面有 9,999 条，一人一条，来自背单词软件 Anki 的用户和他们的三亿五千万次复习。</p>
+<div class="kong"><div class="duan" id="chi1"><button class="niu" data-t="30" aria-pressed="true">一个月</button><button class="niu" data-t="365" aria-pressed="false">一年</button></div><span class="zhu">移到图上，看看某一个人。</span></div>
+<div class="tu"><canvas id="qu"></canvas></div>
+<p class="zhu">横轴是第一次记住以后过了几天，纵轴是还想得起来的可能。黑线是正中间那个人。红点是艾宾浩斯 1885 年的数字：他背的是没有意思的音节，量的是重学时省下多少工夫，和“想不想得起”不完全是一回事，摆在一起只看形状。</p>
+<div class="zhe">
+<div><h3>同一张卡，差别有多大</h3><p id="cha"></p></div>
+<div><h3>为什么比艾宾浩斯忘得慢</h3><p>他背的是“zof、wux”，这些人背的是单词、解剖图、法条，自己挑的，自己做的卡，有意思，也有用。再说，一个人肯天天背卡片，已经和旁人不一样了。</p></div>
+</div>
+
+<h2>替自己排一次复习</h2>
+<p>今天学会一张卡，某一天要考。中间能复习几回，放在哪几天？把红色的小旗拖来拖去，看考试那天还记得几成。</p>
+<div class="kong">
+<label>考试在 <select id="kt"><option value="7">一星期后</option><option value="30" selected>一个月后</option><option value="90">三个月后</option><option value="180">半年后</option></select></label>
+<label>复习 <select id="kn"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select> 次</label>
+<label>记性 <select id="kw"><option value="慢">忘得慢</option><option value="中" selected>不快不慢</option><option value="快">忘得快</option></select></label>
+</div>
+<div class="tu"><canvas id="pai" style="touch-action:none"></canvas></div>
+<div class="kong"><button class="niu" data-p="tu">考前突击</button><button class="niu" data-p="jun">平均隔开</button><button class="niu" data-p="kuan">越隔越远</button><button class="niu shi" data-p="hao">让机器找最好的</button></div>
+<div class="gun"><table id="bi"></table></div>
+<p class="zhu">复习时想得起来，算过关，下次能撑更久；想不起来，重新学一遍，撑的时间缩短。每种可能都按概率算进去，不是掷骰子。模型叫 FSRS-6，三种记性各取一万人里那一段的中位参数。</p>
+
+<h2>第二遍，隔多久最好</h2>
+<p>只能再看一遍。隔得太近，等于没隔；隔得太远，早忘光了，只好重学。最好的间隔，看你想记多久。</p>
+<div class="kong"><label>看完第二遍，再过 <input type="range" id="ri" min="0" max="8" value="3"> <b id="rit"></b> 考</label></div>
+<div class="tu"><canvas id="ge"></canvas></div>
+<p id="gep"></p>
+<p class="zhu">塞佩达等人 2008 年让一千三百多人真的这样学过：一星期后考，最好隔考期的两到四成；一年后考，只要隔半成到一成。要记得越久，就该隔得越远，但不必同比例地远。上面的模型在考期近的时候隔得比真人实验远，到一年就对上了。</p>
+---foot---
+<p>遗忘参数：<a href="https://github.com/open-spaced-repetition/srs-benchmark">open-spaced-repetition/srs-benchmark</a> 的 FSRS-6-recency 结果，每人 21 个参数，由 349,923,850 次复习拟合。这里只用了汇总后的参数，没有任何人的复习记录。</p>
+<p>数的是“隔天以后”的复习，当天反复看的不算。会不会由用户自己点，没有别人核对。艾宾浩斯的数字取自他 1885 年的《记忆》；间隔实验见 Cepeda 等，<i>Psychological Science</i> 19:1095 (2008)。</p>

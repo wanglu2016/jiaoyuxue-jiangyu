@@ -1,0 +1,21 @@
+t: 几十个实验合成一个答案
+d: 皮格马利翁、考前辅导、逃课、评教：六个老问题，几百项研究的原始数字，自己动手合起来算。
+img: preview-hesuan.jpg
+js: d-he.js hesuan.js
+---
+<h1>几十个实验合成一个答案</h1>
+<p class="yin">一项研究说有用，一项说没用，听谁的？把它们全摆出来，大的说话响一点，小的说话轻一点，合起来算一个数。这个办法叫元分析，是教育统计学家格拉斯 1976 年想出来的。这里有六组真的数据，你来合。</p>
+<div class="kong" id="ti6"></div>
+<h2 id="wen" style="margin-top:34px"></h2>
+<p id="shuo"></p>
+<div class="kong"><button class="niu" id="b0">全放回来</button><button class="niu" id="b1">去掉效果最大的三项</button><button class="niu" id="b2">只留人多的一半</button><span class="zhu">点图上哪一行，就把哪一项拿掉或放回。</span></div>
+<div class="tu"><canvas id="lin"></canvas></div>
+<p id="he"></p>
+<div id="tj"><h3 id="tjt"></h3><div class="tu"><canvas id="hui"></canvas></div><p id="tjp"></p></div>
+<h2>放到一把尺子上</h2>
+<p>教育研究爱用“标准差”当单位。把一班孩子的分数排开，三分之二的人落在平均数上下一个标准差里。那么 0.1 是多还是少？</p>
+<div class="tu"><canvas id="chi2"></canvas></div>
+<p class="zhu">红点是这一页和“小班”那一页算出来的，黑点是别人算的。一百个孩子里，正中间那个要是多了 0.1，会往前挪四个位置；多了 0.4，挪十六个。</p>
+---foot---
+<p>数据：R 软件包 <a href="https://github.com/wviechtb/metadat">metadat</a>（Viechtbauer 等，GPL ≥ 2）收录的 Raudenbush 1985、Kalaian &amp; Raudenbush 1996、Bangert-Drowns 等 2004、Cooper 等 2003（经 Konstantopoulos 2011）、Credé 等 2010、Cohen 1981。</p>
+<p>用随机效应模型（DerSimonian–Laird）。同一所学校、同一项研究出的几个数，这里当成各自独立，把握会偏高一些。没有发表的研究不在里面，所以合出来的数往往偏大。141 个大试验的平均见 Lortie-Forgus &amp; Inglis 2019，一对一辅导见 Nickow 等 2020。</p>

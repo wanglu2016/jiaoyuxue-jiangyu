@@ -1,0 +1,14 @@
+教育学与学习科学疆域图 —— 离线版
+
+双击 index.html 就能用，不需要联网，不需要装任何东西。
+
+  index.html     疆域：460 个字，左下角可以换成“描红”
+  yiwang.html    遗忘：一万个人的遗忘曲线，替自己排复习
+  renzi.html     认字：五分钟，拿自己做一个实验
+  xiaoban.html   小班：把 1985 年的签重抽一千遍
+  jiajing.html   家境：353 万个十五岁的孩子
+  hesuan.html    合算：几十个实验合成一个答案
+  dutu.html      读图：从图上读出的十件事
+
+在线版：https://wanglu2016.github.io/jiaoyuxue-jiangyu/
+源码与数据：https://github.com/wanglu2016/jiaoyuxue-jiangyu

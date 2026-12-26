@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>家境写在卷子的哪里 · 教育学与学习科学疆域图</title>
+<meta name="description" content="PISA 八轮、三百五十万个十五岁孩子的原始记录：同样的家境，生在不同的国家，数学差多少？">
+<meta property="og:title" content="家境写在卷子的哪里 · 教育学与学习科学疆域图">
+<meta property="og:description" content="PISA 八轮、三百五十万个十五岁孩子的原始记录：同样的家境，生在不同的国家，数学差多少？">
+<meta property="og:image" content="https://wanglu2016.github.io/jiaoyuxue-jiangyu/assets/preview-jiajing.jpg">
+<meta name="theme-color" content="#fdfefc">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+</head>
+<body class="ye">
+<header class="tou"><div><a class="ming" href="index.html">教育学与学习科学疆域图</a><nav class="dao"></nav></div></header>
+<main>
+<h1>家境写在卷子的哪里</h1>
+<p class="yin" id="yin"></p>
+<div class="kong"><label>年份 <select id="nf"></select></label><label>加一个国家或地区 <select id="gj"></select></label><span id="xz" class="xz"></span></div>
+<div class="tu"><canvas id="xian"></canvas></div>
+<p class="zhu">一条线是一个国家或地区。把它的孩子按家境从穷到富排好，分成十份，每份一个点。横着看是家境，所有地方用同一把尺子；竖着看是数学平均分。线越高，教得越好；线越陡，出身越要紧；线越长，贫富差得越远。点一条线可以选中它。中国内地的几个省市在 2009 到 2018 年参测，换个年份就能看到。</p>
+<p id="dushu"></p>
+
+<h2>抽一个孩子，猜他考多少</h2>
+<p>下面是 2022 年真的坐在考场里的孩子，名字当然没有。先看他是谁，再猜他的数学。全世界的平均大约四百四，经合组织国家大约四百七十。</p>
+<div class="cai"><div id="kapian"></div><div id="cz"></div></div>
+<div class="tu"><canvas id="ji"></canvas></div>
+<p id="jip"></p>
+
+<h2>哪里的学校，彼此差得最远</h2>
+<p>有的国家，随便进哪所学校都差不多，差别在同一间教室里；有的国家，进了哪所学校，成绩就定了大半。</p>
+<div class="kong"><div class="duan" id="hz"><button class="niu" data-k="icc" aria-pressed="true">学校之间差多少</button><button class="niu" data-k="b" aria-pressed="false">家境每高一格多几分</button><button class="niu" data-k="res" aria-pressed="false">寒门出秀</button></div></div>
+<div class="tu"><canvas id="san"></canvas></div>
+<p class="zhu" id="sz"></p>
+
+<h2>书越来越少</h2>
+<p id="shu1"></p>
+<div class="tu"><canvas id="shuj"></canvas></div>
+<p class="zhu">只算 2003 到 2022 年七轮都参加的国家和地区，各算一份。书是孩子自己估的数。书多的家庭样样都好一点，光买书回来，分数不会照这张图涨。</p>
+<h3>刚出来的一轮</h3>
+<p>PISA 2025 的结果在 2026 年 9 月公布，九十一个国家和地区，七十六万多学生。经合组织国家的阅读平均 461 分，数学 463 分，都是有记录以来最低；和 2015 年比，阅读掉了 28 分，数学掉了 22 分。学生的原始记录还没有整理进这一页用的数据，所以上面的图停在 2022 年。</p>
+</main>
+<footer class="jiao"><div>
+<p>数据：OECD PISA 公开的学生记录，2000 到 2022 年，经 R 软件包 <a href="https://github.com/kevinwang09/learningtower">learningtower</a> 整理。每个学生取第一个可能值，按学生权重加权。算出的国家平均分和 OECD 公布的会差一两分。</p>
+<p>“家境”是 OECD 的 ESCS 指数，合并了父母的学历、职业和家里有什么，0 大约是经合组织国家的平均。不同年份的 ESCS 口径有调整，跨年只宜比排位。有的地方十五岁还在上学的孩子不多，考场里的已经是挑剩的。</p>
+<p>国家和地区的名称照 OECD 参测名单。“京沪苏粤”“京沪苏浙”是中国 2015、2018 年参测的四个省市，不代表全国。2025 年一轮的数字见 <a href="https://www.oecd.org/en/publications/2026/09/pisa-2025-results-volume-i_5265bfb1/full-report.html">OECD 报告</a>。</p>
+<p>每个地方的数字：<a href="data/jiajing.csv">jiajing.csv</a></p>
+<p><a href="https://github.com/wanglu2016/jiaoyuxue-jiangyu">源码、数据与说明</a> · 同一系列：<a href="https://wanglu2016.github.io/xinlixue-jiangyu/">心理学</a>、<a href="https://wanglu2016.github.io/shenjingkexue-jiangyu/">神经科学</a>、<a href="https://wanglu2016.github.io/shehuixue-jiangyu/">社会学</a>、<a href="https://wanglu2016.github.io/zhishi-jiangyu/">人类知识</a></p>
+</div></footer>
+<script src="assets/nav.js"></script>
+<script src="assets/ye.js"></script>
+<script src="assets/d-jia.js"></script>
+<script src="assets/jiajing.js"></script>
+</body>
+</html>

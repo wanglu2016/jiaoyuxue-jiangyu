@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>教育学与学习科学疆域图</title>
+<meta name="description" content="一个想法一个字，写在田字格里，红笔批它站不站得住。四百六十个字，从苏美尔的泥板屋写到 2026 年。">
+<meta property="og:title" content="教育学与学习科学疆域图">
+<meta property="og:description" content="一个想法一个字，写在田字格里，红笔批它站不站得住。">
+<meta property="og:image" content="https://wanglu2016.github.io/jiaoyuxue-jiangyu/assets/preview.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fdfefc">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/jiangyu.css">
+</head>
+<body class="tuye">
+<canvas id="tu" tabindex="0" role="application" aria-label="疆域图。方向键在字之间移动，回车打开，斜杠键查找。"></canvas>
+<header id="ti">
+  <h1><span class="sr">教育学与学习科学疆域图</span><canvas id="ming" aria-hidden="true"></canvas></h1>
+  <p>古人画地图先打格子，叫计里画方。孩子学写字也先打格子，叫田字格。这里一个想法写一个字，红笔批它站不站得住。</p>
+</header>
+<div id="ding"><nav class="dao"></nav>
+  <div id="gong"><div id="so"><label class="sr" for="q">查找</label><input id="q" type="search" placeholder="找一个字、一个人、一件事" autocomplete="off"><ul id="jieguo" hidden></ul></div><button class="niu" id="kebtn" aria-expanded="false">六堂课</button><button class="niu" id="quan">全图</button></div>
+  <div id="kelist" hidden></div>
+</div>
+<div id="zuo">
+  <div id="li" role="group" aria-label="老师的红笔"></div>
+  <div id="mo" role="group" aria-label="看法"><button class="niu" data-m="kan" aria-pressed="true">看图</button><button class="niu" data-m="miao" aria-pressed="false">描红</button></div>
+</div>
+<section id="mh" hidden aria-label="描红"></section>
+<aside id="ka" hidden aria-live="polite"></aside>
+<section id="ke" hidden aria-live="polite"></section>
+<div id="che">
+  <div id="nian"><b id="ny"></b><span id="ns"></span></div>
+  <button id="bo" class="niu" aria-label="播放">写一遍</button>
+  <canvas id="chi" tabindex="0" role="slider" aria-label="年份" aria-valuemin="-2000" aria-valuemax="2026"></canvas>
+</div>
+<div id="ts" hidden></div>
+<noscript><p style="padding:40px">这张图要用 JavaScript 画。条目表在 <a href="data/zi.csv">data/zi.csv</a>。</p></noscript>
+<script src="assets/nav.js"></script>
+<script src="assets/d-zi.js"></script>
+<script src="assets/d-bihua.js"></script>
+<script src="assets/bihua.js"></script>
+<script src="assets/fsrs.js"></script>
+<script src="assets/jiangyu.js"></script>
+</body>
+</html>
